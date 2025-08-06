@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>question 12</h1>
+
+    <script>
+        const products = [
+            {
+                id: "P001", name: "wireless Headphones", category: "electronics", price: "59.99", insStock: "true", tags: ["audio", "wireless", "music"], ratings: {average: 4.5, reviewsCount: 120}, releaseDate: "2024-05-15"
+            }, 
+
+            {
+              id: "P002", name: "electric kettle", category: "home appliance", price: "29.99", insStock: "false", tags: ["kitchen", "electric", "boil"], ratings: {average: 4.0, reviewsCount: 85}, releaseDate: "2023-11-10"  
+            },
+
+            {
+                id: "P003", name: "Yoga Mat", category: "sports", price: "19.99", insStock: "true", tags: ["fitness", "yoga", "exercise"], ratings: {average: 4.7, reviewsCount: 200}, releaseDate: "2022-08-01"
+            },
+        ];
+
+        //12 a
+        console.log("All products:");
+           products.forEach(product => {
+            console.log(`${product.name} - price: ${product.price}`);
+             });
+
+     //12b
+       const NewProducts = products.filter(product => product.insStock);
+       console.log("new products:", NewProducts);
+
+
+       //12C
+       const NewElectronic = products.filter(product => product.category);
+       console.log("new products:", NewElectronic);
+
+       //12d
+       const findBlender = products.find(product => product.tags === "blender");
+       console.log("searching blender:", findBlender);
+    </script>
+
+</body>
+</html>
